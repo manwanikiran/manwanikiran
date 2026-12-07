@@ -1,31 +1,23 @@
-Hi 👋, I'm Kiran Manwani
+# Hi 👋, I'm Kiran Manwani
 
-Laravel Backend Developer | PHP | MySQL
+### 💻 Laravel Backend Developer | PHP | MySQL
 
-I'm a Backend Developer with experience in PHP and Laravel. I enjoy learning new technologies and building backend applications.
-
-💻 Working with PHP and Laravel
-
-🔗 Interested in REST API Development
-
-🗄️ Working with MySQL and Database Management
-
-🌱 Currently improving my programming and backend development skills
+I'm a Backend Developer with experience in PHP and Laravel, interested in building backend applications and REST APIs.
 
 📍 Surat, Gujarat, India
 
-🛠️ Technical Skills
+### 🛠️ Technical Skills
 
-Languages: PHP, C, JavaScript
+- **Languages:** PHP, C, JavaScript
+- **Backend:** Laravel, REST APIs
+- **Database:** MySQL, SQL
+- **Tools:** Git, GitHub, Postman
+- **OS:** Linux (Basic Commands)
 
-Backend: Laravel, REST APIs
+### 🤝 Connect With Me
 
-Database: MySQL, SQL
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/manwanikiran)
 
-Tools: Git, GitHub, Postman
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kiran-manwani-2547bb41b/)
 
-🤝 Connect with me
-
-LinkedIn: My LinkedIn Profile
-
-GitHub: @manwanikiran
+🌱 Always learning and improving my backend development skills.
